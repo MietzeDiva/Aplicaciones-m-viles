@@ -5,9 +5,7 @@ import retrofit2.converter.gson.GsonConverterFactory
 
 object RetrofitClient {
 
-    // Emulador de Android: 10.0.2.2 es tu PC.
-    // Celular real: pon la IP de tu PC en el WiFi, ej. "192.168.1.50"
-    private const val HOST = "10.0.2.2"
+    private const val HOST = "10.37.147.209"
 
     private fun crear(baseUrl: String): Retrofit =
         Retrofit.Builder()
